@@ -285,13 +285,6 @@ Contributions are welcome! This project exists to help people — every improvem
 
 ## License
 
-This is an open-source project built to empower Indian citizens with accessible legal knowledge.
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
-<!-- Add your license badge/file here, e.g.: -->
-<!-- [MIT License](LICENSE) -->
-
----
-
-<p align="center">
-  <strong>Let's build something that makes the world safer and more just.</strong> ✊
-</p>
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
