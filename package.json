@@ -1,6 +1,7 @@
 {
   "name": "kanoon-mera-kawach",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
